@@ -1,0 +1,206 @@
+header {
+    width: 100%;
+    height:300px;
+    border-style: solid;
+    border-width: 5px;
+    border-color: rgb(255, 174, 0);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+background-image: url("/imagenes/fondi.jpg");
+}
+
+ img {
+    max-width: 373px; /* Ajusta el tamaño */
+    height: auto;
+}
+ 
+ #menu ul { 
+     list-style: none;
+     margin: 0px;
+     padding: 0px;
+    }
+#menu ul li{ 
+    background-color:orange
+}
+#menu ul a {
+    display:block;
+    color:#fff;
+    text-decoration:none;
+    font-weight:400;
+    font-size:30px;
+    padding:50px;
+    font-family:"HelveticaNeue", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    
+   }
+
+   #menu ul {
+    list-style:none;
+    margin:0;
+    padding:0;
+    }
+    
+    /* items del menu */
+    
+    #menu ul li {
+    background-color:#dd9e15;
+    }
+    
+    /* enlaces del menu */
+    
+    #menu ul a {
+    display:block;
+    color:#fff;
+    text-decoration:none;
+    font-weight:400;
+    font-size:18px;
+    padding:20px;
+    font-family:"HelveticaNeue", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    }
+    
+    /* items del menu */
+    
+    #menu ul li {
+    position:relative;
+    float:left;
+    margin:0;
+    padding:0;
+    }
+    
+    /* efecto al pasar el ratón por los items del menu */
+    
+    #menu ul li:hover {
+    background:orange;
+    }
+    #menu ul ul {
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    background:#eee;
+    padding:0;
+    }
+    
+    /* items del menu desplegable */
+    
+    #menu ul ul li {
+    float:none;
+    width:170px
+    }
+    
+    /* enlaces de los items del menu desplegable */
+    
+    #menu ul ul a {
+    line-height:120%;
+    padding:30px 10px;
+    }
+    
+    /* items del menu desplegable al pasar el ratón */
+    
+    #menu ul li:hover > ul {
+    display:block;
+    }
+
+    .imagen-flotante{ 
+        float: left;
+    margin-right: 15px; }
+
+.Cont1::after{
+    content: "";
+    clear: both;
+    display: table;
+   
+    
+}
+#text1{
+    font-size: 24px;
+    border:2px solid #6747;
+    padding: 10px;}
+.Cont4::after{
+        content: "";
+        clear: both;
+        display: table;
+       
+        
+    }
+ #text1{
+        font-size: 24px;
+        border:2px solid #6747;
+        padding: 10px;}
+     /* --- ESTILOS PARA EL CONTENIDO PRINCIPAL (MAIN) --- */
+
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* Estilos para la sección de presentación */
+#presentacion {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+#presentacion h2 {
+    color: #cc0000; /* Puedes usar el color que usaste para el menú (orange) o definir uno nuevo */
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+/* Estilos para la sección de imágenes en línea */
+#productos-destacados {
+    display: flex; /* Coloca los elementos en línea (horizontalmente) */
+    justify-content: space-around; /* Distribuye el espacio entre los elementos */
+    gap: 20px; /* Espacio entre las columnas */
+    text-align: center;
+}
+
+.item-producto {
+    flex: 1; /* Permite que cada columna ocupe el mismo ancho */
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.item-producto img {
+    width: 100%; /* La imagen ocupa todo el ancho de su contenedor */
+    max-width: 300px; 
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+.bloque-producto img {
+    /* Hace que la imagen ocupe el 90% del ancho de su contenedor */
+    width: 70%; 
+    /* Ajusta la altura automáticamente para no distorsionar */
+    height: auto; 
+    /* Espacio debajo de la imagen */
+    margin-bottom: 15px;
+    /* Centra la imagen dentro del bloque */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    /* Opcional: añade un borde redondeado para estética */
+    border-radius: 5px; 
+}
+/* --- ESTILOS PARA EL CONTENIDO PRINCIPAL (MAIN) --- */
+
+main {
+    /* ESTO ES LO CLAVE para que empiece DEBAJO del menú flotante */
+    clear: both; 
+    
+    /* El resto de estilos que ya tenías: */
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
